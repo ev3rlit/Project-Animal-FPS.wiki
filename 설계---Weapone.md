@@ -70,3 +70,5 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 |private|int|numberOfAmmo|총 가진 탄약 수|
 |private|int|maximumOfAmmo|최대 탄약 수|
 
+
+
