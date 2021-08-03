@@ -12,9 +12,27 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 
 ## 클래스 설계
 
-### public abstract class Weapon
+### public class Gun
 
-|Access Modifier|Data Type|Variable Name|
-|---|---|---|
-|private|string|name|
+|Access Modifier|Data Type|Variable Name|Description|
+|---|---|---|---|
+|private|string|gunType|무기 유형|
+|private|string|name|무기 이름|
+|private|Vector2|recoil|수평반동과 수직반동|
+|private|float|effectiveDistance|유효 사거리|
+|private|int|rateOfFire|연사 속도|
+|private|int|firingMode|단발과 연사|
+|private|float|muzzleVelocity|탄속|
+|private|float|Ergonomics|인체공학 : 조준 속도|
+
+### public class MeleeWeapon
+
+|Access Modifier|Data Type|Variable Name|Description|
+|---|---|---|---|
+|private|string|meleeType|무기 유형|
+|private|string|name|무기 이름|
+|private|float|effectiveDistance|유효 사거리|
+|private|float|rateOfAttack|공격 속도|
 |
+
+### public class RangedWeapon
