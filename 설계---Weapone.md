@@ -63,7 +63,7 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 |private|int|firingMode|단발과 연사|
 |private|float|muzzleVelocity|포구 속도 : 발사체가 총구의 포구를 떠나는 순간의 속도, 즉 최종 발사체의 속도|
 |private|float|Ergonomics|인체공학 : 조준 속도|
-|private|float|reload|재장선 시간|
+|private|float|reloadTime|재장선 시간|
 |private|Ammo|ammo|탄약|
 |private|int|numberOfAmmoInMagazine|탄창에 있는 탄 수|
 |private|int|magazineSize|탄창 크기|
