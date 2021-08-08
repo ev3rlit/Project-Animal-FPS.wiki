@@ -31,9 +31,9 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 ### public enum AmmoType
 |Access Modifier|Data Type|Variable Name|Description|
 |---|---|---|---|
-|-|int|Bullet|총알|
-|-|int|Arrow|화살|
-|-|int|Slingshot|구슬탄|
+|public|int|Bullet|총알|
+|public|int|Arrow|화살|
+|public|int|Slingshot|구슬탄|
 
 ### public class Ammo
 
@@ -58,24 +58,41 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 |private|int|numberOfAmmo|총 가진 화살 수|
 |private|int|maxiumAmmo|최대 화살 수|
 
+### public enum GunType
+
+|Access Modifier|Data Type|Variable Name|Description|
+|---|---|---|---|
+|public|int|Assert Rifle|돌격 소총|
+|public|int|Light Machine Gun|경기관총|
+|public|int|Light Machine Gun|경기관총|
+|public|int|Light Machine Gun|경기관총|
+|public|int|Light Machine Gun|경기관총|
+
 ### public enum FireType
 
 |Access Modifier|Data Type|Variable Name|Description|
 |---|---|---|---|
-|-|int|Raycast|히트 스캔|
-|-|int|Projectile|투사체|
+|public|int|Raycast|히트 스캔|
+|public|int|Projectile|투사체|
+
+### public enum FiringMode
+
+|Access Modifier|Data Type|Variable Name|Description|
+|---|---|---|---|
+|public|int|Single|단발|
+|public|int|FullAuto|연사|
 
 ### public class Gun
 
 |Access Modifier|Data Type|Variable Name|Description|
 |---|---|---|---|
 |private|string|gunType|총기 유형|
-|private|string|fireType|발사 유형|
+|private|FireType|fireType|발사 유형|
 |private|string|name|총기 이름|
 |private|Vector2|recoil|수평반동과 수직반동|
 |private|float|effectiveDistance|유효 사거리|
 |private|float|rateOfFire|연사 속도|
-|private|int|firingMode|단발과 연사|
+|private|FiringMode|firingMode|단발과 연사|
 |private|float|muzzleVelocity|포구 속도 : 발사체가 총구의 포구를 떠나는 순간의 속도, 즉 최종 발사체의 속도|
 |private|float|Ergonomics|인체공학 : 조준 속도|
 |private|float|reloadTime|재장선 시간|
