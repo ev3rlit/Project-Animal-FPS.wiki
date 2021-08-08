@@ -28,11 +28,18 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 
 ### public class RangedWeapon : Weapon
 
+### public enum AmmoType
+|Access Modifier|Data Type|Variable Name|Description|
+|---|---|---|---|
+|-|int|Bullet|총알|
+|-|int|Arrow|화살|
+|-|int|Slingshot|구슬탄|
+
 ### public class Ammo
 
 |Access Modifier|Data Type|Variable Name|Description|
 |---|---|---|---|
-|private|string|type|탄약 유형|
+|private|AmmoType|type|탄약 유형|
 |private|string|name|탄약 이름|
 |private|float|projectileSpeed|투사체 속도|
 |private|float|damage|공격력|
@@ -51,11 +58,19 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 |private|int|numberOfAmmo|총 가진 화살 수|
 |private|int|maxiumAmmo|최대 화살 수|
 
+### public enum FireType
+
+|Access Modifier|Data Type|Variable Name|Description|
+|---|---|---|---|
+|-|int|Raycast|히트 스캔|
+|-|int|Projectile|투사체|
+
 ### public class Gun
 
 |Access Modifier|Data Type|Variable Name|Description|
 |---|---|---|---|
 |private|string|gunType|총기 유형|
+|private|string|fireType|발사 유형|
 |private|string|name|총기 이름|
 |private|Vector2|recoil|수평반동과 수직반동|
 |private|float|effectiveDistance|유효 사거리|
