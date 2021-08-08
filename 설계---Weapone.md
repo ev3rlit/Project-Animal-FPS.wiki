@@ -64,9 +64,9 @@ Weapon은 추상적인 개념의 무기이며, Weapon을 상속 받아 하위 �
 |---|---|---|---|
 |public|int|Assert Rifle|돌격 소총|
 |public|int|Light Machine Gun|경기관총|
-|public|int|Light Machine Gun|경기관총|
-|public|int|Light Machine Gun|경기관총|
-|public|int|Light Machine Gun|경기관총|
+|public|int|Pistol|자동 권총|
+|public|int|Revolver|리볼버|
+|public|int|Semi Automatic Sniper Rifle|반자동 저격소총|
 
 ### public enum FireType
 
